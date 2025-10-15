@@ -1,0 +1,6 @@
+EMAIL_SENDER_API_URL=
+SENDER_EMAIL=
+MESSAGE_TOKEN=your_real_token_here
+RECIPIENT_NAME=Website Monitor
+MONITOR_URLS=https://youtube.com,https://google.com
+CHECK_INTERVAL=60
